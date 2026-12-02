@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sorveteria — painel de vendas 2025</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-in">
+    <div>
+      <h1>Sorveteria <span>painel de vendas 2025</span></h1>
+      <p class="aviso">Dados fictícios, guardados no MongoDB e lidos por aggregation pipelines.</p>
+    </div>
+    <div class="filtro" role="group" aria-label="Canal de venda">
+      <span class="filtro-rotulo">Canal</span>
+      <div class="seg" id="seg-canal"></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="kpis" id="kpis" aria-label="Indicadores"></section>
+
+  <section class="grade">
+    <article class="card larga">
+      <header><span class="q">Q3</span><h2>Como o faturamento muda ao longo do ano?</h2></header>
+      <div class="legenda" id="leg-mensal"></div>
+      <div class="graf" id="g-mensal"></div>
+      <details><summary>Ver como tabela</summary><div id="t-mensal"></div></details>
+    </article>
+
+    <article class="card">
+      <header><span class="q">Q1</span><h2>Quais produtos mais vendem?</h2>
+        <div class="seg pequeno" id="seg-prod"></div></header>
+      <div class="graf" id="g-prod"></div>
+      <details><summary>Ver como tabela</summary><div id="t-prod"></div></details>
+    </article>
+
+    <article class="card">
+      <header><span class="q">Q2</span><h2>Qual categoria dá mais lucro?</h2></header>
+      <div class="graf" id="g-cat"></div>
+      <details><summary>Ver como tabela</summary><div id="t-cat"></div></details>
+    </article>
+
+    <article class="card larga">
+      <header><span class="q">Q4</span><h2>Quando a loja enche?</h2></header>
+      <p class="sub">Número de vendas por dia da semana e hora. Quanto mais escuro, mais movimento.</p>
+      <div class="graf" id="g-heat"></div>
+      <details><summary>Ver como tabela</summary><div id="t-heat"></div></details>
+    </article>
+
+    <article class="card">
+      <header><span class="q">Q5</span><h2>Qual o ticket médio de cada canal?</h2></header>
+      <p class="sub">Sempre mostra os três canais; o selecionado fica em destaque.</p>
+      <div class="graf" id="g-canal"></div>
+      <details><summary>Ver como tabela</summary><div id="t-canal"></div></details>
+    </article>
+
+    <article class="card">
+      <header><span class="q">Q6</span><h2>Como os clientes pagam?</h2></header>
+      <div class="graf" id="g-pag"></div>
+      <details><summary>Ver como tabela</summary><div id="t-pag"></div></details>
+    </article>
+
+    <article class="card">
+      <header><span class="q">Q7</span><h2>Quem são os 10 melhores clientes?</h2></header>
+      <div class="graf" id="g-cli"></div>
+    </article>
+
+    <article class="card">
+      <header><span class="q">Q8</span><h2>De quais bairros vêm os clientes?</h2></header>
+      <p class="sub">Receita das vendas com cliente identificado.</p>
+      <div class="graf" id="g-bairro"></div>
+      <details><summary>Ver como tabela</summary><div id="t-bairro"></div></details>
+    </article>
+
+    <article class="card">
+      <header><span class="q">Q9</span><h2>O que é comprado junto?</h2></header>
+      <p class="sub">Pares de produtos na mesma venda.</p>
+      <div class="graf" id="g-combo"></div>
+      <details><summary>Ver como tabela</summary><div id="t-combo"></div></details>
+    </article>
+
+    <article class="card">
+      <header><span class="q">Q10</span><h2>Os clientes voltam?</h2></header>
+      <p class="sub" id="sub-fid"></p>
+      <div class="graf" id="g-fid"></div>
+      <details><summary>Ver como tabela</summary><div id="t-fid"></div></details>
+    </article>
+  </section>
+</main>
+
+<footer>Dados exportados do MongoDB (coleções <code>vendas</code>, <code>produtos</code> e <code>clientes</code>) por <code>scripts/05_exportar_painel.py</code>.</footer>
+<div id="dica" role="tooltip"></div>
+<script src="dados.js"></script>
+<script src="painel.js"></script>
+</body>
+</html>

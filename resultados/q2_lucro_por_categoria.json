@@ -1,0 +1,44 @@
+[
+  {
+    "categoria": "Açaí",
+    "receita": 183670.0,
+    "lucro": 110201.5,
+    "margem_pct": 60.0
+  },
+  {
+    "categoria": "Sorvete",
+    "receita": 112111.0,
+    "lucro": 72465.2,
+    "margem_pct": 64.6
+  },
+  {
+    "categoria": "Milkshake",
+    "receita": 53712.0,
+    "lucro": 35534.1,
+    "margem_pct": 66.2
+  },
+  {
+    "categoria": "Picolé",
+    "receita": 48221.0,
+    "lucro": 31597.4,
+    "margem_pct": 65.5
+  },
+  {
+    "categoria": "Casquinha",
+    "receita": 43857.5,
+    "lucro": 27715.3,
+    "margem_pct": 63.2
+  },
+  {
+    "categoria": "Sundae",
+    "receita": 34724.0,
+    "lucro": 22708.8,
+    "margem_pct": 65.4
+  },
+  {
+    "categoria": "Bebida",
+    "receita": 24984.0,
+    "lucro": 13487.0,
+    "margem_pct": 54.0
+  }
+]

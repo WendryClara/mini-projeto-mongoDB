@@ -1,0 +1,23 @@
+[
+  {
+    "vendas": 1848,
+    "canal": "app",
+    "receita": 60439.5,
+    "ticket_medio": 32.71,
+    "itens_por_venda": 2.32
+  },
+  {
+    "vendas": 3711,
+    "canal": "delivery",
+    "receita": 118411.5,
+    "ticket_medio": 31.91,
+    "itens_por_venda": 2.31
+  },
+  {
+    "vendas": 13161,
+    "canal": "balcão",
+    "receita": 322428.5,
+    "ticket_medio": 24.5,
+    "itens_por_venda": 1.78
+  }
+]

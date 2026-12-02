@@ -1,0 +1,42 @@
+[
+  {
+    "unidades": 4848,
+    "produto": "Bola de chocolate",
+    "receita": 29088.0
+  },
+  {
+    "unidades": 4479,
+    "produto": "Casquinha simples",
+    "receita": 22395.0
+  },
+  {
+    "unidades": 4182,
+    "produto": "Açaí 500 ml",
+    "receita": 83640.0
+  },
+  {
+    "unidades": 3956,
+    "produto": "Bola de creme",
+    "receita": 23736.0
+  },
+  {
+    "unidades": 3635,
+    "produto": "Açaí 300 ml",
+    "receita": 50890.0
+  },
+  {
+    "unidades": 3479,
+    "produto": "Bola de morango",
+    "receita": 20874.0
+  },
+  {
+    "unidades": 3023,
+    "produto": "Picolé de limão",
+    "receita": 12092.0
+  },
+  {
+    "unidades": 2890,
+    "produto": "Bola de flocos",
+    "receita": 18785.0
+  }
+]

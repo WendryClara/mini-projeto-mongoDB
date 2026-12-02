@@ -1,0 +1,58 @@
+[
+  {
+    "vendas": 365,
+    "par": [
+      "Bola de chocolate",
+      "Casquinha simples"
+    ]
+  },
+  {
+    "vendas": 337,
+    "par": [
+      "Açaí 500 ml",
+      "Bola de chocolate"
+    ]
+  },
+  {
+    "vendas": 334,
+    "par": [
+      "Açaí 300 ml",
+      "Bola de chocolate"
+    ]
+  },
+  {
+    "vendas": 296,
+    "par": [
+      "Bola de chocolate",
+      "Bola de creme"
+    ]
+  },
+  {
+    "vendas": 292,
+    "par": [
+      "Açaí 500 ml",
+      "Casquinha simples"
+    ]
+  },
+  {
+    "vendas": 286,
+    "par": [
+      "Açaí 500 ml",
+      "Bola de creme"
+    ]
+  },
+  {
+    "vendas": 278,
+    "par": [
+      "Açaí 300 ml",
+      "Casquinha simples"
+    ]
+  },
+  {
+    "vendas": 273,
+    "par": [
+      "Bola de creme",
+      "Casquinha simples"
+    ]
+  }
+]

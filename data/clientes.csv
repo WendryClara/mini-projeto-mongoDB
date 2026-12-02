@@ -1,0 +1,401 @@
+cliente_id,nome,bairro,data_cadastro
+C001,Samuel Santos,Alto da Serra,2025-11-27
+C002,Fábio Almeida,Boa Vista,2025-01-01
+C003,Marina Ribeiro,Centro,2025-04-29
+C004,Marina Santos,Centro,2025-01-23
+C005,Gabriela Costa,Jardim das Flores,2025-02-20
+C006,Vítor Silva,Jardim das Flores,2025-10-11
+C007,Júlia Barbosa,São José,2025-04-10
+C008,Ana Gomes,Cidade Nova,2025-04-27
+C009,Pedro Carvalho,Beira Rio,2025-07-23
+C010,Lucas Almeida,Vila Nova,2025-01-16
+C011,Samuel Souza,Centro,2025-04-17
+C012,Vítor Silva,Alto da Serra,2025-03-01
+C013,Samuel Pereira,Cidade Nova,2025-02-14
+C014,Olívia Martins,Jardim das Flores,2025-05-23
+C015,Tatiane Oliveira,Vila Nova,2025-06-15
+C016,Samuel Martins,Jardim das Flores,2025-08-22
+C017,Carla Martins,Jardim das Flores,2025-10-16
+C018,Tatiane Silva,Alto da Serra,2025-06-19
+C019,Camila Souza,Centro,2025-06-26
+C020,Rafaela Ribeiro,Centro,2025-06-09
+C021,Isabela Pereira,Boa Vista,2025-05-31
+C022,Samuel Oliveira,Vila Nova,2025-05-22
+C023,Tatiane Carvalho,Centro,2025-03-17
+C024,Mateus Ribeiro,Alto da Serra,2025-10-08
+C025,Samuel Almeida,Centro,2025-10-20
+C026,Marina Rocha,Jardim das Flores,2025-06-25
+C027,João Ribeiro,Jardim das Flores,2025-01-13
+C028,Tatiane Costa,Centro,2025-01-17
+C029,Gabriela Souza,Vila Nova,2025-03-15
+C030,Felipe Ribeiro,Boa Vista,2025-03-19
+C031,Ana Santos,Jardim das Flores,2025-10-26
+C032,Elaine Oliveira,São José,2025-05-03
+C033,Isabela Carvalho,São José,2025-03-11
+C034,Karen Gomes,Centro,2025-07-06
+C035,Hugo Ribeiro,Alto da Serra,2025-08-19
+C036,Carla Barbosa,Centro,2025-09-19
+C037,Rodrigo Costa,Alto da Serra,2025-06-11
+C038,Pedro Rocha,Vila Nova,2025-10-29
+C039,Ana Barbosa,São José,2025-06-30
+C040,Rafaela Pereira,Jardim das Flores,2025-07-09
+C041,Karen Lima,Cidade Nova,2025-02-04
+C042,Elaine Lima,Jardim das Flores,2025-09-17
+C043,Nelson Ribeiro,Jardim das Flores,2025-11-13
+C044,Karen Santos,Cidade Nova,2025-11-18
+C045,Felipe Barbosa,Centro,2025-11-05
+C046,Felipe Santos,Boa Vista,2025-06-21
+C047,Elaine Ferreira,São José,2025-04-04
+C048,Yasmin Santos,Centro,2025-02-22
+C049,Lucas Rocha,Centro,2025-11-11
+C050,Camila Silva,Centro,2025-10-27
+C051,Rodrigo Ribeiro,Cidade Nova,2025-11-01
+C052,Júlia Lima,São José,2025-04-26
+C053,Vítor Lima,Vila Nova,2025-04-09
+C054,Yasmin Costa,Vila Nova,2025-10-13
+C055,Letícia Martins,Vila Nova,2025-05-26
+C056,Rodrigo Pereira,Beira Rio,2025-04-12
+C057,Olívia Carvalho,Cidade Nova,2025-11-23
+C058,Bruno Pereira,São José,2025-01-12
+C059,Mateus Rocha,Jardim das Flores,2025-10-26
+C060,Elaine Gomes,Centro,2025-11-19
+C061,Rodrigo Rocha,Jardim das Flores,2025-07-20
+C062,Lucas Costa,Beira Rio,2025-01-26
+C063,Felipe Martins,Centro,2025-05-28
+C064,Diego Barbosa,Jardim das Flores,2025-09-26
+C065,Samuel Pereira,Boa Vista,2025-02-16
+C066,Karen Gomes,Beira Rio,2025-07-07
+C067,Rafaela Silva,Vila Nova,2025-03-08
+C068,Olívia Barbosa,Centro,2025-06-07
+C069,Isabela Lima,São José,2025-03-05
+C070,Ana Gomes,São José,2025-11-16
+C071,João Carvalho,Centro,2025-05-11
+C072,Rodrigo Silva,Boa Vista,2025-06-05
+C073,Nelson Silva,Alto da Serra,2025-03-29
+C074,Lucas Barbosa,Boa Vista,2025-10-07
+C075,Lucas Carvalho,Alto da Serra,2025-03-10
+C076,Elaine Ribeiro,Boa Vista,2025-05-01
+C077,Rodrigo Ferreira,Jardim das Flores,2025-09-01
+C078,Fábio Souza,Vila Nova,2025-05-02
+C079,Diego Costa,Centro,2025-05-24
+C080,Rodrigo Lima,Boa Vista,2025-05-19
+C081,Nelson Rocha,Vila Nova,2025-09-29
+C082,Marina Carvalho,São José,2025-11-18
+C083,Gabriela Silva,Beira Rio,2025-09-21
+C084,Diego Pereira,Boa Vista,2025-09-08
+C085,Ana Silva,Centro,2025-06-03
+C086,Gabriela Pereira,Boa Vista,2025-03-17
+C087,Camila Martins,Centro,2025-11-20
+C088,Carla Barbosa,São José,2025-03-13
+C089,Elaine Souza,Jardim das Flores,2025-03-20
+C090,Vítor Ribeiro,Centro,2025-03-18
+C091,Bruno Souza,Centro,2025-10-12
+C092,Diego Santos,Centro,2025-06-14
+C093,Lucas Oliveira,Vila Nova,2025-06-10
+C094,Nelson Ferreira,Centro,2025-05-07
+C095,Felipe Almeida,Vila Nova,2025-04-10
+C096,João Almeida,Boa Vista,2025-04-21
+C097,Pedro Carvalho,Vila Nova,2025-03-22
+C098,Lucas Costa,Vila Nova,2025-01-18
+C099,Rodrigo Oliveira,Vila Nova,2025-03-02
+C100,Júlia Silva,Boa Vista,2025-06-22
+C101,Yasmin Oliveira,São José,2025-10-17
+C102,Gabriela Ferreira,Jardim das Flores,2025-09-17
+C103,Vítor Carvalho,Jardim das Flores,2025-03-01
+C104,Camila Pereira,Centro,2025-08-19
+C105,Diego Pereira,Beira Rio,2025-03-30
+C106,Camila Santos,Vila Nova,2025-11-18
+C107,Karen Santos,Centro,2025-10-30
+C108,Ana Lima,Alto da Serra,2025-02-10
+C109,Mateus Lima,Boa Vista,2025-05-29
+C110,Ana Ferreira,Beira Rio,2025-09-22
+C111,Carla Gomes,Centro,2025-10-16
+C112,Bruno Pereira,Vila Nova,2025-03-10
+C113,Rafaela Pereira,Vila Nova,2025-11-19
+C114,Karen Barbosa,Boa Vista,2025-10-09
+C115,Vítor Gomes,Centro,2025-03-03
+C116,Olívia Gomes,Vila Nova,2025-04-06
+C117,Bruno Gomes,Boa Vista,2025-09-24
+C118,Pedro Carvalho,Centro,2025-02-21
+C119,Gabriela Pereira,São José,2025-04-04
+C120,Nelson Rocha,Jardim das Flores,2025-04-03
+C121,Diego Lima,Cidade Nova,2025-04-07
+C122,Gabriela Ribeiro,Vila Nova,2025-11-23
+C123,Nelson Silva,Vila Nova,2025-03-08
+C124,Elaine Santos,Jardim das Flores,2025-02-21
+C125,Paulo Ribeiro,Jardim das Flores,2025-08-09
+C126,Elaine Martins,Boa Vista,2025-06-08
+C127,Lucas Lima,São José,2025-01-30
+C128,Rafaela Ribeiro,Boa Vista,2025-02-16
+C129,João Souza,Jardim das Flores,2025-08-13
+C130,Samuel Carvalho,Beira Rio,2025-04-29
+C131,Camila Ferreira,São José,2025-05-07
+C132,Rodrigo Oliveira,Centro,2025-05-24
+C133,Isabela Barbosa,Centro,2025-05-12
+C134,Yasmin Souza,Jardim das Flores,2025-06-03
+C135,Elaine Silva,Centro,2025-06-06
+C136,Camila Lima,Alto da Serra,2025-11-20
+C137,Lucas Ferreira,São José,2025-02-26
+C138,Camila Ferreira,Vila Nova,2025-09-22
+C139,Paulo Pereira,Centro,2025-08-06
+C140,Nelson Carvalho,Jardim das Flores,2025-06-20
+C141,Tatiane Rocha,São José,2025-02-28
+C142,Nelson Almeida,Boa Vista,2025-10-24
+C143,Lucas Rocha,Centro,2025-08-21
+C144,Lucas Carvalho,Jardim das Flores,2025-01-05
+C145,Diego Barbosa,Vila Nova,2025-08-01
+C146,Rodrigo Silva,São José,2025-07-20
+C147,Vítor Martins,Vila Nova,2025-07-12
+C148,Nelson Ribeiro,Jardim das Flores,2025-08-14
+C149,Rafaela Souza,Vila Nova,2025-01-23
+C150,Hugo Almeida,Cidade Nova,2025-01-05
+C151,Olívia Rocha,Centro,2025-10-22
+C152,Felipe Souza,Vila Nova,2025-02-05
+C153,Karen Barbosa,Jardim das Flores,2025-08-29
+C154,Pedro Pereira,São José,2025-08-28
+C155,Elaine Costa,Centro,2025-05-08
+C156,Isabela Barbosa,Jardim das Flores,2025-04-09
+C157,Samuel Ferreira,Jardim das Flores,2025-02-16
+C158,Samuel Souza,Vila Nova,2025-07-11
+C159,Nelson Lima,Cidade Nova,2025-10-23
+C160,Hugo Martins,Jardim das Flores,2025-10-11
+C161,Marina Lima,Centro,2025-07-24
+C162,Paulo Carvalho,Vila Nova,2025-10-02
+C163,Marina Carvalho,Centro,2025-04-06
+C164,Júlia Ferreira,Vila Nova,2025-03-26
+C165,Nelson Silva,Alto da Serra,2025-04-04
+C166,Samuel Almeida,Centro,2025-03-01
+C167,Karen Silva,Beira Rio,2025-04-01
+C168,João Gomes,Beira Rio,2025-09-19
+C169,Samuel Lima,Jardim das Flores,2025-06-21
+C170,Felipe Lima,Boa Vista,2025-11-04
+C171,Pedro Santos,Boa Vista,2025-10-15
+C172,Vítor Carvalho,Cidade Nova,2025-11-19
+C173,Tatiane Lima,Beira Rio,2025-03-08
+C174,Fábio Costa,Boa Vista,2025-06-07
+C175,Pedro Carvalho,Jardim das Flores,2025-06-23
+C176,Carla Barbosa,Centro,2025-07-01
+C177,Pedro Pereira,São José,2025-03-27
+C178,Elaine Pereira,Beira Rio,2025-10-31
+C179,Hugo Carvalho,Vila Nova,2025-08-04
+C180,Samuel Rocha,Alto da Serra,2025-02-06
+C181,Elaine Almeida,Centro,2025-03-03
+C182,Vítor Pereira,Centro,2025-01-05
+C183,Samuel Oliveira,Vila Nova,2025-02-25
+C184,Marina Barbosa,Centro,2025-08-15
+C185,Nelson Souza,Jardim das Flores,2025-01-26
+C186,Rafaela Ferreira,Boa Vista,2025-06-29
+C187,Gabriela Pereira,Alto da Serra,2025-07-08
+C188,Gabriela Silva,Vila Nova,2025-08-11
+C189,Camila Barbosa,Centro,2025-06-22
+C190,Pedro Ribeiro,Boa Vista,2025-06-11
+C191,Olívia Barbosa,Cidade Nova,2025-11-03
+C192,Lucas Santos,Alto da Serra,2025-05-12
+C193,Vítor Rocha,Beira Rio,2025-07-23
+C194,Nelson Souza,Centro,2025-09-22
+C195,Fábio Almeida,Jardim das Flores,2025-08-17
+C196,Letícia Martins,Centro,2025-06-24
+C197,Tatiane Costa,Vila Nova,2025-03-27
+C198,Camila Costa,São José,2025-01-09
+C199,Tatiane Silva,Vila Nova,2025-08-29
+C200,Vítor Santos,Centro,2025-03-15
+C201,Fábio Lima,Boa Vista,2025-05-13
+C202,Felipe Rocha,Centro,2025-02-06
+C203,Hugo Oliveira,Jardim das Flores,2025-06-29
+C204,Yasmin Rocha,São José,2025-09-06
+C205,Nelson Ferreira,Alto da Serra,2025-11-17
+C206,Camila Santos,Boa Vista,2025-01-02
+C207,Olívia Ribeiro,São José,2025-03-01
+C208,Hugo Rocha,Boa Vista,2025-01-19
+C209,Nelson Gomes,Beira Rio,2025-06-02
+C210,Ana Martins,Jardim das Flores,2025-01-25
+C211,Ana Ferreira,Cidade Nova,2025-01-21
+C212,Carla Ribeiro,Cidade Nova,2025-03-11
+C213,Gabriela Rocha,São José,2025-09-06
+C214,Paulo Almeida,Centro,2025-11-06
+C215,Diego Santos,São José,2025-05-07
+C216,Isabela Martins,Jardim das Flores,2025-04-17
+C217,Nelson Carvalho,Jardim das Flores,2025-01-02
+C218,Marina Silva,Vila Nova,2025-05-31
+C219,Rafaela Ribeiro,Centro,2025-04-05
+C220,Carla Costa,Boa Vista,2025-02-23
+C221,Rafaela Ribeiro,Centro,2025-02-25
+C222,Vítor Costa,Jardim das Flores,2025-04-20
+C223,Lucas Oliveira,São José,2025-10-13
+C224,Vítor Martins,Cidade Nova,2025-11-01
+C225,Ana Gomes,Alto da Serra,2025-01-17
+C226,Isabela Oliveira,Vila Nova,2025-03-24
+C227,Paulo Ferreira,Boa Vista,2025-08-15
+C228,Isabela Oliveira,Jardim das Flores,2025-11-18
+C229,Yasmin Carvalho,Jardim das Flores,2025-05-30
+C230,Júlia Lima,Boa Vista,2025-02-11
+C231,Fábio Almeida,Beira Rio,2025-04-26
+C232,Hugo Martins,São José,2025-10-14
+C233,Karen Silva,Centro,2025-11-13
+C234,Yasmin Almeida,Jardim das Flores,2025-07-29
+C235,Paulo Pereira,Vila Nova,2025-03-18
+C236,Gabriela Gomes,São José,2025-09-11
+C237,Hugo Santos,Centro,2025-03-24
+C238,Gabriela Gomes,Boa Vista,2025-11-06
+C239,Fábio Costa,Centro,2025-03-30
+C240,Yasmin Santos,Jardim das Flores,2025-10-18
+C241,Hugo Carvalho,Jardim das Flores,2025-05-13
+C242,Diego Souza,Vila Nova,2025-01-03
+C243,Gabriela Oliveira,Jardim das Flores,2025-08-27
+C244,Elaine Almeida,Vila Nova,2025-03-06
+C245,Nelson Oliveira,Jardim das Flores,2025-05-02
+C246,Fábio Souza,Alto da Serra,2025-03-01
+C247,Camila Ferreira,São José,2025-04-20
+C248,João Lima,Boa Vista,2025-02-02
+C249,Samuel Costa,Cidade Nova,2025-01-15
+C250,João Martins,São José,2025-11-07
+C251,Carla Souza,Vila Nova,2025-07-14
+C252,Karen Oliveira,Jardim das Flores,2025-03-20
+C253,Lucas Oliveira,Centro,2025-08-19
+C254,Karen Lima,Boa Vista,2025-01-03
+C255,Isabela Oliveira,Centro,2025-04-06
+C256,Marina Ribeiro,Alto da Serra,2025-05-09
+C257,Lucas Carvalho,Jardim das Flores,2025-01-17
+C258,Vítor Rocha,Jardim das Flores,2025-05-03
+C259,Tatiane Lima,Boa Vista,2025-03-10
+C260,Ana Pereira,Vila Nova,2025-03-01
+C261,Felipe Martins,São José,2025-02-08
+C262,Yasmin Carvalho,Beira Rio,2025-01-08
+C263,Gabriela Lima,Boa Vista,2025-02-23
+C264,Fábio Silva,Centro,2025-09-09
+C265,Elaine Souza,Vila Nova,2025-06-15
+C266,Bruno Rocha,Beira Rio,2025-11-22
+C267,Pedro Lima,Alto da Serra,2025-01-17
+C268,Júlia Rocha,Boa Vista,2025-01-21
+C269,Camila Costa,São José,2025-08-22
+C270,Hugo Ribeiro,Beira Rio,2025-01-11
+C271,Camila Carvalho,Cidade Nova,2025-05-21
+C272,Nelson Carvalho,Alto da Serra,2025-10-27
+C273,Vítor Oliveira,Centro,2025-01-07
+C274,Bruno Rocha,Vila Nova,2025-07-08
+C275,Felipe Oliveira,Beira Rio,2025-02-02
+C276,Ana Ferreira,Boa Vista,2025-09-18
+C277,Paulo Martins,Vila Nova,2025-08-21
+C278,Nelson Pereira,Vila Nova,2025-08-17
+C279,Vítor Ferreira,Centro,2025-10-16
+C280,Camila Souza,Beira Rio,2025-03-23
+C281,Mateus Almeida,Boa Vista,2025-03-27
+C282,Pedro Carvalho,Beira Rio,2025-07-02
+C283,Carla Silva,Vila Nova,2025-01-29
+C284,Carla Lima,Alto da Serra,2025-01-10
+C285,Mateus Martins,Vila Nova,2025-05-16
+C286,Rodrigo Souza,São José,2025-05-12
+C287,Paulo Martins,Boa Vista,2025-05-21
+C288,Bruno Barbosa,Alto da Serra,2025-08-17
+C289,Pedro Costa,Boa Vista,2025-03-01
+C290,Samuel Souza,Vila Nova,2025-08-12
+C291,Samuel Carvalho,Vila Nova,2025-05-31
+C292,Letícia Rocha,Boa Vista,2025-07-01
+C293,Samuel Almeida,Boa Vista,2025-06-30
+C294,Vítor Santos,Centro,2025-11-20
+C295,Olívia Ribeiro,Beira Rio,2025-10-26
+C296,Letícia Souza,Beira Rio,2025-03-22
+C297,Karen Costa,São José,2025-03-18
+C298,João Silva,Alto da Serra,2025-01-03
+C299,Rodrigo Oliveira,Vila Nova,2025-05-28
+C300,Rodrigo Carvalho,Boa Vista,2025-09-23
+C301,João Ribeiro,Vila Nova,2025-07-25
+C302,Tatiane Ferreira,Vila Nova,2025-06-26
+C303,João Souza,Vila Nova,2025-04-25
+C304,Júlia Silva,Jardim das Flores,2025-11-14
+C305,Gabriela Ferreira,São José,2025-07-09
+C306,Karen Costa,Vila Nova,2025-01-05
+C307,Paulo Carvalho,Centro,2025-01-04
+C308,Lucas Costa,Boa Vista,2025-03-20
+C309,Diego Souza,Jardim das Flores,2025-04-24
+C310,Ana Costa,Alto da Serra,2025-11-15
+C311,Karen Pereira,Boa Vista,2025-04-12
+C312,Isabela Barbosa,Centro,2025-08-16
+C313,Samuel Lima,Beira Rio,2025-05-03
+C314,Vítor Gomes,Boa Vista,2025-01-28
+C315,Letícia Ribeiro,Alto da Serra,2025-01-17
+C316,Carla Lima,Alto da Serra,2025-11-25
+C317,Marina Barbosa,Boa Vista,2025-08-14
+C318,Paulo Lima,Centro,2025-10-30
+C319,Ana Almeida,Jardim das Flores,2025-11-09
+C320,Karen Ribeiro,Jardim das Flores,2025-01-15
+C321,Lucas Almeida,Jardim das Flores,2025-07-10
+C322,Vítor Ferreira,Vila Nova,2025-09-23
+C323,Rodrigo Carvalho,Centro,2025-10-30
+C324,Rafaela Ribeiro,Boa Vista,2025-07-19
+C325,Nelson Silva,Centro,2025-11-08
+C326,Letícia Costa,Vila Nova,2025-05-08
+C327,Bruno Santos,Centro,2025-02-12
+C328,Carla Santos,Centro,2025-03-02
+C329,Fábio Souza,Boa Vista,2025-05-24
+C330,Letícia Pereira,Beira Rio,2025-08-19
+C331,Vítor Pereira,Boa Vista,2025-06-10
+C332,Diego Rocha,Cidade Nova,2025-10-31
+C333,Vítor Costa,Beira Rio,2025-10-19
+C334,Diego Pereira,São José,2025-11-19
+C335,Marina Souza,Vila Nova,2025-06-02
+C336,Vítor Ribeiro,Vila Nova,2025-07-10
+C337,Nelson Ribeiro,São José,2025-03-03
+C338,Rodrigo Lima,São José,2025-05-21
+C339,Letícia Ribeiro,Alto da Serra,2025-05-26
+C340,Diego Costa,Centro,2025-08-16
+C341,João Pereira,São José,2025-04-17
+C342,Tatiane Barbosa,Vila Nova,2025-02-16
+C343,Karen Santos,Boa Vista,2025-04-23
+C344,Pedro Ferreira,São José,2025-02-12
+C345,Rafaela Martins,Alto da Serra,2025-11-07
+C346,Vítor Pereira,Centro,2025-03-13
+C347,Rodrigo Almeida,Jardim das Flores,2025-01-17
+C348,Paulo Pereira,Cidade Nova,2025-08-25
+C349,Nelson Pereira,Jardim das Flores,2025-06-15
+C350,Nelson Silva,Vila Nova,2025-02-28
+C351,Lucas Lima,Vila Nova,2025-04-02
+C352,Marina Carvalho,Centro,2025-01-16
+C353,Vítor Pereira,Boa Vista,2025-06-04
+C354,Hugo Almeida,Centro,2025-04-23
+C355,Camila Gomes,Jardim das Flores,2025-01-06
+C356,Vítor Rocha,São José,2025-07-22
+C357,Mateus Almeida,Jardim das Flores,2025-08-15
+C358,Isabela Almeida,Alto da Serra,2025-05-11
+C359,Letícia Lima,Vila Nova,2025-04-21
+C360,Bruno Souza,Beira Rio,2025-08-10
+C361,Nelson Ribeiro,São José,2025-07-30
+C362,Carla Lima,Centro,2025-01-30
+C363,Pedro Gomes,Alto da Serra,2025-02-22
+C364,Vítor Martins,Boa Vista,2025-09-08
+C365,Olívia Oliveira,Centro,2025-05-29
+C366,Rodrigo Ribeiro,Boa Vista,2025-09-28
+C367,Olívia Ferreira,Centro,2025-05-22
+C368,Lucas Oliveira,Centro,2025-08-14
+C369,Yasmin Oliveira,Vila Nova,2025-10-06
+C370,Olívia Ribeiro,Beira Rio,2025-06-06
+C371,Nelson Rocha,Vila Nova,2025-02-26
+C372,Vítor Rocha,Jardim das Flores,2025-01-02
+C373,Marina Costa,Alto da Serra,2025-02-21
+C374,Nelson Martins,Centro,2025-04-14
+C375,Ana Martins,São José,2025-06-19
+C376,Mateus Souza,Boa Vista,2025-10-31
+C377,Samuel Pereira,Boa Vista,2025-05-26
+C378,Gabriela Rocha,Jardim das Flores,2025-11-07
+C379,Lucas Ferreira,Centro,2025-08-04
+C380,João Souza,Centro,2025-11-18
+C381,Paulo Ribeiro,Vila Nova,2025-01-10
+C382,Samuel Souza,Beira Rio,2025-03-15
+C383,Felipe Almeida,Jardim das Flores,2025-02-27
+C384,Rafaela Oliveira,Jardim das Flores,2025-04-05
+C385,Pedro Pereira,Vila Nova,2025-04-11
+C386,Nelson Oliveira,Centro,2025-04-28
+C387,Olívia Lima,Jardim das Flores,2025-05-30
+C388,Olívia Barbosa,Vila Nova,2025-02-04
+C389,Samuel Ferreira,Jardim das Flores,2025-03-28
+C390,Júlia Lima,Beira Rio,2025-02-07
+C391,Mateus Lima,Boa Vista,2025-04-28
+C392,Carla Martins,Cidade Nova,2025-04-16
+C393,Nelson Pereira,Beira Rio,2025-02-10
+C394,Olívia Ferreira,Beira Rio,2025-05-05
+C395,Rodrigo Pereira,Alto da Serra,2025-08-16
+C396,Fábio Almeida,Centro,2025-07-20
+C397,Paulo Ribeiro,Jardim das Flores,2025-01-16
+C398,Diego Barbosa,Beira Rio,2025-05-08
+C399,Samuel Souza,Beira Rio,2025-07-21
+C400,Vítor Oliveira,Beira Rio,2025-02-08

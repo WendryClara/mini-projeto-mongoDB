@@ -1,0 +1,50 @@
+[
+  {
+    "vendas": 1128,
+    "bairro": "Jardim das Flores",
+    "receita": 30552.5,
+    "clientes": 64
+  },
+  {
+    "vendas": 956,
+    "bairro": "Centro",
+    "receita": 28832.0,
+    "clientes": 80
+  },
+  {
+    "vendas": 990,
+    "bairro": "Vila Nova",
+    "receita": 28420.0,
+    "clientes": 67
+  },
+  {
+    "vendas": 953,
+    "bairro": "Beira Rio",
+    "receita": 27203.5,
+    "clientes": 35
+  },
+  {
+    "vendas": 719,
+    "bairro": "Boa Vista",
+    "receita": 20277.5,
+    "clientes": 56
+  },
+  {
+    "vendas": 566,
+    "bairro": "São José",
+    "receita": 17068.5,
+    "clientes": 43
+  },
+  {
+    "vendas": 255,
+    "bairro": "Alto da Serra",
+    "receita": 7224.5,
+    "clientes": 31
+  },
+  {
+    "vendas": 201,
+    "bairro": "Cidade Nova",
+    "receita": 6045.5,
+    "clientes": 18
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "por_dia": [
+      {
+        "vendas": 3864,
+        "receita": 103627.5,
+        "dia": "sábado"
+      },
+      {
+        "vendas": 3692,
+        "receita": 98435.0,
+        "dia": "domingo"
+      },
+      {
+        "vendas": 2973,
+        "receita": 78980.0,
+        "dia": "sexta"
+      },
+      {
+        "vendas": 2346,
+        "receita": 62319.5,
+        "dia": "quinta"
+      },
+      {
+        "vendas": 2152,
+        "receita": 60301.0,
+        "dia": "quarta"
+      },
+      {
+        "vendas": 1856,
+        "receita": 49674.5,
+        "dia": "terça"
+      },
+      {
+        "vendas": 1837,
+        "receita": 47942.0,
+        "dia": "segunda"
+      }
+    ],
+    "por_hora": [
+      {
+        "vendas": 2638,
+        "hora": 20
+      },
+      {
+        "vendas": 2388,
+        "hora": 16
+      },
+      {
+        "vendas": 2342,
+        "hora": 19
+      },
+      {
+        "vendas": 1998,
+        "hora": 17
+      },
+      {
+        "vendas": 1992,
+        "hora": 15
+      }
+    ]
+  }
+]

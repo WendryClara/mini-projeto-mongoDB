@@ -1,0 +1,22 @@
+produto_id,nome,categoria,preco,custo
+P01,Bola de chocolate,Sorvete,6.00,2.20
+P02,Bola de morango,Sorvete,6.00,2.00
+P03,Bola de creme,Sorvete,6.00,1.90
+P04,Bola de flocos,Sorvete,6.50,2.40
+P05,Bola de coco,Sorvete,6.00,2.10
+P06,Bola de pistache,Sorvete,8.00,3.50
+P07,Casquinha simples,Casquinha,5.00,1.80
+P08,Casquinha dupla,Casquinha,8.50,3.20
+P09,Picolé de limão,Picolé,4.00,1.20
+P10,Picolé de uva,Picolé,4.00,1.20
+P11,Picolé de chocolate,Picolé,5.50,2.00
+P12,Picolé de leite ninho,Picolé,6.50,2.60
+P13,Açaí 300 ml,Açaí,14.00,5.50
+P14,Açaí 500 ml,Açaí,20.00,8.00
+P15,Açaí 700 ml,Açaí,27.00,11.00
+P16,Milkshake de chocolate,Milkshake,16.00,5.50
+P17,Milkshake de morango,Milkshake,16.00,5.30
+P18,Sundae com calda de chocolate,Sundae,12.00,4.00
+P19,Sundae de frutas vermelhas,Sundae,13.00,4.80
+P20,Água mineral,Bebida,4.00,1.20
+P21,Refrigerante lata,Bebida,6.00,3.50

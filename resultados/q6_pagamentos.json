@@ -1,0 +1,26 @@
+[
+  {
+    "vendas": 7473,
+    "pagamento": "pix",
+    "receita": 200018.0,
+    "percentual": 39.9
+  },
+  {
+    "vendas": 4678,
+    "pagamento": "cartão de crédito",
+    "receita": 127497.0,
+    "percentual": 25.0
+  },
+  {
+    "vendas": 3767,
+    "pagamento": "dinheiro",
+    "receita": 98454.5,
+    "percentual": 20.1
+  },
+  {
+    "vendas": 2802,
+    "pagamento": "cartão de débito",
+    "receita": 75310.0,
+    "percentual": 15.0
+  }
+]

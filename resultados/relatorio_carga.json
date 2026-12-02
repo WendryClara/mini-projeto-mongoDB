@@ -1,0 +1,8 @@
+{
+  "produtos": 21,
+  "clientes": 400,
+  "vendas": 18720,
+  "itens_embutidos": 36269,
+  "vendas_com_cliente": 5768,
+  "vendas_sem_itens": 0
+}

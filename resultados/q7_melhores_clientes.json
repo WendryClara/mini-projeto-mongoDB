@@ -1,0 +1,62 @@
+[
+  {
+    "compras": 321,
+    "cliente": "João Gomes",
+    "bairro": "Beira Rio",
+    "gasto": 9384.5
+  },
+  {
+    "compras": 297,
+    "cliente": "Samuel Oliveira",
+    "bairro": "Vila Nova",
+    "gasto": 8254.5
+  },
+  {
+    "compras": 265,
+    "cliente": "Diego Pereira",
+    "bairro": "Beira Rio",
+    "gasto": 7542.0
+  },
+  {
+    "compras": 154,
+    "cliente": "Karen Costa",
+    "bairro": "São José",
+    "gasto": 4721.5
+  },
+  {
+    "compras": 137,
+    "cliente": "Nelson Carvalho",
+    "bairro": "Jardim das Flores",
+    "gasto": 3667.0
+  },
+  {
+    "compras": 103,
+    "cliente": "Fábio Almeida",
+    "bairro": "Centro",
+    "gasto": 3419.0
+  },
+  {
+    "compras": 123,
+    "cliente": "Fábio Souza",
+    "bairro": "Boa Vista",
+    "gasto": 3360.5
+  },
+  {
+    "compras": 100,
+    "cliente": "Nelson Oliveira",
+    "bairro": "Jardim das Flores",
+    "gasto": 2849.5
+  },
+  {
+    "compras": 95,
+    "cliente": "Nelson Rocha",
+    "bairro": "Jardim das Flores",
+    "gasto": 2533.0
+  },
+  {
+    "compras": 78,
+    "cliente": "Tatiane Lima",
+    "bairro": "Boa Vista",
+    "gasto": 2326.0
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "faixas_de_visitas": [
+      {
+        "_id": 1,
+        "clientes": 22
+      },
+      {
+        "_id": 2,
+        "clientes": 104
+      },
+      {
+        "_id": 6,
+        "clientes": 192
+      },
+      {
+        "_id": 16,
+        "clientes": 56
+      },
+      {
+        "_id": 41,
+        "clientes": 20
+      }
+    ],
+    "sumidos_ha_60_dias": [
+      {
+        "_id": null,
+        "sumidos": 21,
+        "total": 394
+      }
+    ]
+  }
+]

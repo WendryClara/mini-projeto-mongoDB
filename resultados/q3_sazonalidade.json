@@ -1,0 +1,74 @@
+[
+  {
+    "mes": 1,
+    "gelados": 36606.0,
+    "acai_e_bebidas": 22156.0,
+    "total": 58762.0
+  },
+  {
+    "mes": 2,
+    "gelados": 31449.0,
+    "acai_e_bebidas": 19495.0,
+    "total": 50944.0
+  },
+  {
+    "mes": 3,
+    "gelados": 28469.0,
+    "acai_e_bebidas": 18737.0,
+    "total": 47206.0
+  },
+  {
+    "mes": 4,
+    "gelados": 22246.0,
+    "acai_e_bebidas": 15807.0,
+    "total": 38054.0
+  },
+  {
+    "mes": 5,
+    "gelados": 17986.0,
+    "acai_e_bebidas": 16272.0,
+    "total": 34258.0
+  },
+  {
+    "mes": 6,
+    "gelados": 12214.0,
+    "acai_e_bebidas": 13313.0,
+    "total": 25527.0
+  },
+  {
+    "mes": 7,
+    "gelados": 13584.0,
+    "acai_e_bebidas": 13229.0,
+    "total": 26814.0
+  },
+  {
+    "mes": 8,
+    "gelados": 15962.0,
+    "acai_e_bebidas": 15933.0,
+    "total": 31896.0
+  },
+  {
+    "mes": 9,
+    "gelados": 18532.0,
+    "acai_e_bebidas": 15722.0,
+    "total": 34254.0
+  },
+  {
+    "mes": 10,
+    "gelados": 24864.0,
+    "acai_e_bebidas": 15721.0,
+    "total": 40585.0
+  },
+  {
+    "mes": 11,
+    "gelados": 31514.0,
+    "acai_e_bebidas": 19961.0,
+    "total": 51476.0
+  },
+  {
+    "mes": 12,
+    "gelados": 39198.0,
+    "acai_e_bebidas": 22308.0,
+    "total": 61506.0
+  }
+]
